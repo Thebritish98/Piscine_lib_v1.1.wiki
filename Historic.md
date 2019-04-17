@@ -19,4 +19,7 @@ _**update code_core v0.2.6 (17/04 at 10h28)**_ By Lucas
          -m_points and m_links from std::unordered_map<std::string , ....*> to simple std::vector<...*>
          -transform all id from std::string to unsigned int (correction in all code)
  
+_**update code_core v0.2.5 (Ruben Edition) (17/04 at 15h30)**_ By Ruben
+    Introducing pareto and Path classes
+
 _**update code_core v0.0.0 (17/04 at 00h00)**_ By
