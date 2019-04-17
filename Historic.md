@@ -22,4 +22,5 @@ _**update code_core v0.2.6 (17/04 at 10h28)**_ By Lucas
 _**update code_core v0.2.5 (Ruben Edition) (17/04 at 15h30)**_ By Ruben
     Introducing pareto and Path classes
 
-_**update code_core v0.0.0 (17/04 at 00h00)**_ By
+_**update code_core v0.3.1 (17/04 at 20h54)**_ By Ruben
+    Correcting bugs of 0.2.5 and clen code
