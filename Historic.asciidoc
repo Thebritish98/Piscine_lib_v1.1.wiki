@@ -52,3 +52,10 @@ _**update code_core v0.3.3 (18/04 at 4h51)**_ By Ruben
     First test of functionnable pareto
     resolve multiple conflicts between 0.3.2 and actual code
 
+
+_**update code_core v0.1 (18/04 at 14h03)**_ By Lucas
+
+    Changing features:
+    Adding BoardResult's class for showing an svg result
+    adding function to svgfile to increase adaptability with patterns
+    New files structuration with ressource (for text ) and design_template for resultboard patterns
