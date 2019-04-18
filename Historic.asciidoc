@@ -66,7 +66,15 @@ _**update code_core v0.4.1 (18/04 at 22h45)**_ By Ruben
     Changing features:
     Adding pareto searching path (work but improvement in progress)
     
+
+_**update code_core v0.4.2 (18/04 at 23h55)**_ By Lucas
+
+    Changing features:
+    Adaptable graph model
+    Removing show_svg() replacing by add_Model()
+    create constructor of copy for path and for graph with path and base graph
+
+
 _**update code_core v0.4.2 (18/04 at 00h00)**_ By 
 
     Changing features:
-
