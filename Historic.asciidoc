@@ -53,7 +53,7 @@ _**update code_core v0.3.3 (18/04 at 4h51)**_ By Ruben
     resolve multiple conflicts between 0.3.2 and actual code
 
 
-_**update code_core v0.1 (18/04 at 14h03)**_ By Lucas
+_**update code_core v0.4 (18/04 at 14h03)**_ By Lucas
 
     Changing features:
     Adding BoardResult's class for showing an svg result
