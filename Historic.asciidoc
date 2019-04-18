@@ -61,4 +61,12 @@ _**update code_core v0.4 (18/04 at 14h03)**_ By Lucas
     New files structuration with ressource (for text ) and design_template for resultboard patterns
 
 
-_**update code_core v0.0.0 (18/04 at 00h00)**_ By 
+_**update code_core v0.4.1 (18/04 at 22h45)**_ By Ruben
+
+    Changing features:
+    Adding pareto searching path (work but improvement in progress)
+    
+_**update code_core v0.4.2 (18/04 at 00h00)**_ By 
+
+    Changing features:
+
