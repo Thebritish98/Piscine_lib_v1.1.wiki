@@ -83,6 +83,12 @@ _**update code_core v0.4.2.1 (19/04 at 17h21)**_ By Lucas
     Creating working Graph showing method
 
 
+_**update code_core v0.5 (20/04 at 01h37)**_ By Lucas
+
+    Changing features:
+    Adding retro_turbo and saucisson texture
+    Updating addGraph not to receipt an std::unordered map but 2 std::vectors
+
 _**update code_core v0.4.2 (18/04 at 00h00)**_ By 
 
     Changing features:
