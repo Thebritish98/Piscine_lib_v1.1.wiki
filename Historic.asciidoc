@@ -75,6 +75,17 @@ _**update code_core v0.4.2 (18/04 at 23h55)**_ By Lucas
     create constructor of copy for path and for graph with path and base graph
 
 
+_**update code_core v0.4.2.1 (19/04 at 17h21)**_ By Lucas
+
+    Changing features:
+    Fixing bugs
+    Adding texture to High-Tech template
+    Creating working Graph showing method
+
+
 _**update code_core v0.4.2 (18/04 at 00h00)**_ By 
 
     Changing features:
+
+
+
